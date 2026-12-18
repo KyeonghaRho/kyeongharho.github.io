@@ -1,521 +1,463 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">    
-    <title>Kyeongha Rho</title>
-    <meta content="width=device-width, initial-scale=1" name="viewport">
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js">
-    </script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="./assets/css/style.css" rel="stylesheet">
-<style>
-a.author:link { color: #000000; }
-a.author:visited { color: #000000; } 
-a.author:hover { color: #666666; } 
-a.author:active { color: #BBBBBB; } 
-a.author {
-    text-decoration: none;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyeongha Rho | KAIST</title>
+  <meta name="description" content="Kyeongha Rho (노경하), Ph.D. candidate in Electrical Engineering at KAIST. Research on efficient and reliable multimodal AI across vision, audio, and language.">
+  <link rel="canonical" href="https://kyeongharho.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="assets/js/home.js" defer></script>
 </head>
-<body>
-    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand">Kyeongha Rho</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" 
-        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+<body id="home">
+  <a class="skip" href="#aboutme">Skip to main content</a>
+  <header class="topbar">
+    <div class="layout">
+      <div class="navigation">
+        <a class="mobile-name" href="#home">Kyeongha Rho</a>
+        <nav id="sections" aria-label="Sections">
+          <a href="#aboutme" aria-current="location">About Me</a>
+          <a href="#news">News</a>
+          <a href="#education">Education &amp; Experience</a>
+          <a href="#pubs">Publications</a>
+          <a href="#honors">Awards</a>
+          <a href="#service">Service</a>
+          <a href="#teaching">Teaching</a>
+        </nav>
+        <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+          <svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg>
+          <svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg>
         </button>
-
-        <div class="collapse navbar-collapse" id="navbarNavDropdown">
-        <ul class="navbar-nav">
-            <!-- 네비 메뉴들 -->
-            <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="#aboutme">About me</a></li>
-            <li class="nav-item"><a class="nav-link" href="#pubs">Publications</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-        <!-- 오른쪽 끝에 다크모드 토글 버튼 -->
-        <button id="darkModeToggle" class="btn btn-outline-light btn-sm ms-auto">Dark Mode</button>
-        </div>
+        <button class="menu" type="button" aria-label="Section menu" aria-controls="sections" aria-expanded="false">
+          <svg class="icon open-menu" aria-hidden="true"><use href="#menu"/></svg>
+          <svg class="icon close-menu" aria-hidden="true"><use href="#close"/></svg>
+        </button>
+      </div>
     </div>
-    </nav>
+  </header>
 
-    <!-- Page Content -->
-    <br>
-    <!-- Page Content -->
-     <!-- ======= Intro Section ======= -->
-    <section id="home">
-        <div class="container" style="padding-top: 4em;">
-            <div class="row">
-                <div class="col-sm-2"><img alt="Member image" class="img-responsive center-block d-block mx-auto" src="./assets/profile/profile.jpeg" style="width:100%; max-width:200pt; margin-bottom:5pt; border-radius: 50%;"></div>
-                <div class="col-lg-10" style=";">
-                    <div style="margin-top:10pt; text-align:justify;">
-                        <div style="font-size: 20px">
-                            <b>Kyeongha Rho</b>
-                        </div>
-                        <div style="font-size: 20px; margin-bottom:5pt">
-                            노경하
-                        </div>
-                        <div style="font-size: 14px; margin-bottom:5pt">
-                            Ph.D. Candidate <br>
-                            School of Electrical Engineering, KAIST
-                        </div>
-                        <div style="font-size: 14px; margin-bottom:5pt">
-                            <!-- <a class="btn btn-outline-dark btn-sm" href="https://drive.google.com/file/d/1XGwuw59x1I6UYY539eGtlH79IGpjjwZk/view?usp=sharing">CV</a>
-                            <a class="btn btn-outline-dark btn-sm" href="https://scholar.google.com/citations?user=_izQenUAAAAJ&hl=en">Google Scholar</a> 
-                            <a class="btn btn-outline-dark btn-sm" href="https://github.com/KyeonghaRho">GitHub</a>
-                            <a class="btn btn-outline-dark btn-sm" href="https://www.linkedin.com/in/kyeongha-rho-a36a5010a/">LinkedIn</a>
-                            <a class="btn btn-outline-dark btn-sm" href="mailto:khrho325@kaist.ac.kr">Mail</a> -->
-                            <a class="btn btn-outline-dark btn-sm"
-                                href="https://drive.google.com/file/d/17z2X0R3z_o-MCoOkBAkXLi0dSgGADAX_/view?usp=sharing"
-                                target="_blank" rel="noopener noreferrer">CV</a>
+  <div class="layout page">
+    <aside class="profile" aria-label="Profile">
+      <img class="portrait" src="assets/profile/profile.jpeg" width="1709" height="1709" alt="Kyeongha Rho (노경하)">
+      <h1>Kyeongha Rho</h1>
+      <p class="position">Ph.D. Candidate</p>
+      <p class="affiliation">KAIST</p>
+      <a class="email" href="mailto:khrho325@kaist.ac.kr">khrho325 at kaist.ac.kr</a>
+      <div class="socials" id="contact">
+        <a href="https://drive.google.com/file/d/17z2X0R3z_o-MCoOkBAkXLi0dSgGADAX_/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="CV" title="Curriculum vitae">CV</a>
+        <a href="https://scholar.google.com/citations?user=_izQenUAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+          <svg class="icon scholar" aria-hidden="true"><use href="#scholar"/></svg>
+        </a>
+        <a href="https://github.com/KyeonghaRho" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/kyeongha-rho-a36a5010a/?locale=en_US" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>
+        </a>
+        <a href="mailto:khrho325@kaist.ac.kr" aria-label="Email Kyeongha Rho" title="Email">
+          <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+        </a>
+      </div>
+      <ul class="interests" aria-label="Research topics">
+        <li>Multimodal AI</li>
+        <li>Omni-LLMs</li>
+        <li>Efficient AI</li>
+        <li>Audio-Video Generation</li>
+      </ul>
+    </aside>
 
-                            <a class="btn btn-outline-dark btn-sm"
-                                href="https://scholar.google.com/citations?user=_izQenUAAAAJ&hl=en"
-                                target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <main>
+      <section id="aboutme">
+        <h2>About Me</h2>
+        <p>I am a third-year Ph.D. student at KAIST, where I also earned my M.S. degree. I am fortunate to continue working with Professor <a href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>, who advised me during my master’s studies.</p>
+        <p>My research focuses on building efficient and reliable multimodal AI systems that can perceive, reason, and generate across vision, audio, and language. My recent work explores both multimodal representation learning and the efficiency of multimodal models, from token compression for omni-modal LLMs and parameter-/memory-efficient audio-visual learning to multimodal understanding and generation tasks such as joint audio-video generation, audio-visual captioning, active speaker detection, and talking-face generation. I am particularly interested in bridging fundamental multimodal learning with practical AI applications, including real-time multimodal assistants, video understanding, human-AI interaction, and generative content creation.</p>
+      </section>
 
-                            <a class="btn btn-outline-dark btn-sm"
-                                href="https://github.com/KyeonghaRho"
-                                target="_blank" rel="noopener noreferrer">GitHub</a>
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <span>Our paper <span aria-hidden="true">📝</span>&nbsp;<a href="https://arxiv.org/abs/2612.11808" target="_blank" rel="noopener noreferrer">ECO</a> is now available on arXiv.</span>
+          </li>
+          <li>
+            <time datetime="2026-10">Oct 2026</time>
+            <span>I was named a <span aria-hidden="true">🏆</span>&nbsp;<a href="https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer:~:text=Kyeongha%20Rho" target="_blank" rel="noopener noreferrer">Top Reviewer</a> at NeurIPS&nbsp;2026.</span>
+          </li>
+          <li>
+            <time datetime="2026-05">May 2026</time>
+            <span>Our paper <span aria-hidden="true">🎉</span>&nbsp;<a href="https://mm.kaist.ac.kr/pubs/pdfs/jung26d.pdf" target="_blank" rel="noopener noreferrer">Inference-Time Scaling for Joint Audio–Video Generation</a> was published in TMLR.</span>
+          </li>
+          <li>
+            <time datetime="2026-05">May 2026</time>
+            <span>Our paper <span aria-hidden="true">📝</span>&nbsp;<a href="https://arxiv.org/abs/2605.11605" target="_blank" rel="noopener noreferrer">Keep What Audio Cannot Say</a> is now available on arXiv.</span>
+          </li>
+          <li>
+            <time datetime="2025-12">Dec 2025</time>
+            <span>Our paper <span aria-hidden="true">📝</span>&nbsp;<a href="https://arxiv.org/abs/2512.00115" target="_blank" rel="noopener noreferrer">MoLT</a> is now available on arXiv.</span>
+          </li>
+          <li>
+            <time datetime="2025-07">Jul 2025</time>
+            <span>I received the <span aria-hidden="true">🏆</span>&nbsp;<a href="https://ee.kaist.ac.kr/en/research-achieve/three-graduate-students-from-the-school-of-electrical-engineering-selected-as-recipients-of-the-2nd-presidential-science-scholarship-for-graduate-students/" target="_blank" rel="noopener noreferrer">Presidential Science Scholarship</a>.</span>
+          </li>
+          <li>
+            <time datetime="2025-04">Apr 2025</time>
+            <span>Our paper <span aria-hidden="true">🎉</span>&nbsp;<a href="https://mm.kaist.ac.kr/pubs/pdfs/rho25a.pdf" target="_blank" rel="noopener noreferrer">LAVCap</a> was published in the ICASSP 2025 proceedings.</span>
+          </li>
+        </ul>
+      </section>
 
-                            <a class="btn btn-outline-dark btn-sm"
-                                href="https://www.linkedin.com/in/kyeongha-rho-a36a5010a/?locale=en_US"
-                                target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <div class="background">
+        <section id="education">
+          <h2>Education</h2>
+          <article>
+            <h3>Korea Advanced Institute of Science and Technology (KAIST)</h3>
+            <p>Ph.D. in Electrical Engineering</p>
+            <p>Advisor: <a href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a></p>
+            <p class="dates">Sep. 2024 - Feb. 2028 (expected)</p>
+          </article>
+          <article>
+            <h3>Korea Advanced Institute of Science and Technology (KAIST)</h3>
+            <p>M.S. in Electrical Engineering</p>
+            <p>Advisor: <a href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a></p>
+            <p class="dates">Sep. 2022 - Aug. 2024</p>
+          </article>
+          <article>
+            <h3>Korea Advanced Institute of Science and Technology (KAIST)</h3>
+            <p>B.S. in Electrical Engineering</p>
+            <p>Magna Cum Laude</p>
+            <p class="dates">Mar. 2015 - Feb. 2019</p>
+          </article>
+        </section>
 
-                            <a class="btn btn-outline-dark btn-sm"
-                                href="mailto:khrho325@kaist.ac.kr"
-                                target="_blank" rel="noopener noreferrer">Mail</a>
-                        </div>
-                    </div>
-                </div>
+        <section id="experience">
+          <h2>Experience</h2>
+          <article>
+            <h3>Naver Webtoon</h3>
+            <p>AI Research Intern</p>
+            <p>Advisor: Seungkwon Kim</p>
+            <p class="dates">Jul. 2022 - Aug. 2022</p>
+          </article>
+          <article>
+            <h3>Agency for Defense Development (ADD)</h3>
+            <p>Research Officer</p>
+            <p>Advisor: <a href="https://read12300.github.io/" target="_blank" rel="noopener noreferrer">Youngjung Kim</a></p>
+            <p class="dates">Jun. 2019 - May 2022</p>
+          </article>
+          <article>
+            <h3>Data Intelligence Lab, KAIST</h3>
+            <p>Research Assistant</p>
+            <p>Advisor: <a href="https://sites.google.com/view/whanglab/professor" target="_blank" rel="noopener noreferrer">Steven Euijong Whang</a></p>
+            <p class="dates">Mar. 2018 - Dec. 2018</p>
+          </article>
+        </section>
+      </div>
+
+      <section id="pubs">
+        <h2>Publications</h2>
+        <p class="contribution"><sup>*</sup> Equal contribution</p>
+
+        <article class="publication" id="eco">
+          <button type="button" class="thumbnail" aria-label="Enlarge ECO figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/26-3_ECO_robust.png" alt="ECO figure" loading="lazy">
+            <span class="badge">arXiv 2026</span>
+          </button>
+          <div>
+            <h3>ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption</h3>
+            <p class="authors">
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                Tae Wook Haam<sup>*</sup>,
+                <a class="author" href="https://cjmin.me/" target="_blank" rel="noopener noreferrer">Jongmin Choi</a>,
+                <a class="author" href="https://sites.google.com/view/daniel-woodside-jang/home" target="_blank" rel="noopener noreferrer">Kangwook Jang</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">arXiv preprint, 2026.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2612.11808" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Resume Section ======= -->
-    <section class="resume" id="aboutme">
-        <div class="container" data-aos="fade-up">
-            <div class="row">
-                <div class="col-lg-12">
-                    <hr>
-
-                    <h2>About me</h2>
-
-                    <p>I am a third-year Ph.D. student at KAIST, where I also earned my M.S. degree. I am fortunate to continue working with Professor <a href="http://mm.kaist.ac.kr/joon/" target="_blank">Joon Son Chung</a>, who advised me during my master’s studies. My research focuses on building efficient and reliable multimodal AI systems that can perceive, reason, and generate across vision, audio, and language.</p>
-                    <p>My recent work explores both multimodal representation learning and the efficiency of multimodal models, from token compression for omni-modal LLMs and parameter-/memory-efficient audio-visual learning to multimodal understanding and generation tasks such as joint audio-video generation, audio-visual captioning, active speaker detection, and talking-face generation. I am particularly interested in bridging fundamental multimodal learning with practical AI applications, including real-time multimodal assistants, video understanding, human-AI interaction, and generative content creation.</p>
-
-
-                </div>
+        <article class="publication" id="keep-what-audio-cannot-say">
+          <button type="button" class="thumbnail" aria-label="Enlarge Keep What Audio Cannot Say figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/26-1_ContextGuard.png" alt="Keep What Audio Cannot Say figure" loading="lazy">
+            <span class="badge">arXiv 2026</span>
+          </button>
+          <div>
+            <h3>Keep What Audio Cannot Say: Context-Preserving Token Pruning for Omni-LLMs</h3>
+            <p class="authors">
+                <a class="author" href="https://cyongong.github.io/" target="_blank" rel="noopener noreferrer">Chaeyoung Jung</a><sup>*</sup>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">arXiv preprint, 2026.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2605.11605" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Education Section ======= -->
-    <section class="resume" id="education">
-        <div class="container" data-aos="fade-up">
-            <div class="row">
-                <div class="col-lg-12">
-                    <hr>
-                    <h2>Education</h2>
-
-                    <div class="resume-item">
-                        <h4>Korea Advanced Institute of Science and Technology (KAIST), Republic of Korea</h4>
-                        <h5>Sep. 2024 - Present</h5>
-                        <p><i>Ph.D. in Electrical Engineering</i> (Advisor: Joon Son Chung)</p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Korea Advanced Institute of Science and Technology (KAIST), Republic of Korea</h4>
-                        <h5>Sep. 2022 - Aug. 2024</h5>
-                        <p><i>M.S. in Electrical Engineering</i> (Advisor: Joon Son Chung)</p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Korea Advanced Institute of Science and Technology (KAIST), Republic of Korea</h4>
-                        <h5>Mar. 2015 - Feb. 2019</h5>
-                        <p><i>B.S. in Electrical Engineering</i> (Magna Cum Laude)</p>
-                    </div>
-                </div>
+        <article class="publication" id="its-avgen">
+          <button type="button" class="thumbnail" aria-label="Enlarge ITS-AVGen figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/26-2_ITS_AVGen.png" alt="ITS-AVGen figure" loading="lazy">
+            <span class="badge">TMLR 2026</span>
+          </button>
+          <div>
+            <h3>Inference-Time Scaling for Joint Audio–Video Generation</h3>
+            <p class="authors">
+                <a class="author" href="https://jung-jaemin.github.io/" target="_blank" rel="noopener noreferrer">Jaemin Jung</a>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong>,
+                <a class="author" href="https://dlsrbgg33.github.io/" target="_blank" rel="noopener noreferrer">Inkyu Shin</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">Transactions on Machine Learning Research <strong>(TMLR)</strong>, 2026.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2606.03183" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://jung-jaemin.github.io/ITS-AVGen-Proj/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Project Page</a>
+                <a href="https://github.com/kaistmm/ITS-AVGen" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Code</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Work Experience Section ======= -->
-    <section class="resume" id="experience">
-        <div class="container" data-aos="fade-up">
-            <div class="row">
-                <div class="col-lg-12">
-                    <hr>
-                    <h2>Work Experience</h2>
-
-                    <div class="resume-item">
-                        <h4>Naver Webtoon, Republic of Korea</h4>
-                        <h5>Jul. 2022 - Aug. 2022</h5>
-                        <p><i>AI Research Intern</i> (Advisor: Seungkwon Kim)</p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Agency for Defense Development (ADD), Republic of Korea</h4>
-                        <h5>Jun. 2019 - May. 2022</h5>
-                        <p><i>Research Officer</i> (Advisor: Youngjung Kim)</p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Data Intelligence Lab in KAIST, Republic of Korea</h4>
-                        <h5>Mar. 2018 - Dec. 2018</h5>
-                        <p><i>Research Assistant</i> (Advisor: Steven Euijong Whang)</p>
-                    </div>
-                </div>
+        <article class="publication" id="molt">
+          <button type="button" class="thumbnail" aria-label="Enlarge MoLT figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/25-2_MoLT_rev.png" alt="MoLT figure" loading="lazy">
+            <span class="badge">arXiv 2025</span>
+          </button>
+          <div>
+            <h3>MoLT: Mixture of Layer-Wise Tokens for Efficient Audio-Visual Learning</h3>
+            <p class="authors">
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                Hyeongkeun Lee<sup>*</sup>,
+                <a class="author" href="https://chojw.github.io/" target="_blank" rel="noopener noreferrer">Jae Won Cho</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">arXiv preprint, 2025.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2512.00115" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Pubs Section ======= -->
-    <section class="resume" id="pubs">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12" style=";">
-                    <hr>
-                    <h2>Publications</h2>
-
-                    <div class="card mb-4">
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/26-3_ECO_robust.png" alt="ECO paper thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption</b><br>
-                                    Kyeongha Rho<sup>*</sup>, Tae Wook Haam<sup>*</sup>, Jongmin Choi, Kangwook Jang, Joon Son Chung<br>
-                                    Preprint, 2026<br>
-                                    <a href="https://arxiv.org/abs/2612.11808" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/26-1_ContextGuard.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>Keep What Audio Cannot Say: Context-Preserving Token Pruning for Omni-LLMs</b><br>
-                                    Chaeyong Jung<sup>*</sup>, Kyeongha Rho<sup>*</sup>, Joon Son Chung<br>
-                                    Preprint, 2026<br>
-                                    <a href="https://arxiv.org/abs/2605.11605" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/25-2_MoLT_rev.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>MoLT: Mixture of Layer-Wise Tokens for Efficient Audio-Visual Learning</b><br>
-                                    Kyeongha Rho<sup>*</sup>, Hyeongkeun Lee<sup>*</sup>, Jae Won Cho, Joon Son Chung<br>
-                                    Preprint, 2025<br>
-                                    <a href="https://arxiv.org/abs/2512.00115" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/26-2_ITS_AVGen.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>Inference-Time Scaling for Joint Audio–Video Generation</b><br>
-                                    Jaemin Jung, Kyeongha Rho, Inkyu Shin, Joon Son Chung<br>
-                                    TMLR 2026<br>
-                                    <a href="https://arxiv.org/abs/2606.03183" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://jung-jaemin.github.io/ITS-AVGen-Proj/" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Project Page</a>
-                                    <a href="https://github.com/kaistmm/ITS-AVGen" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/25-1_LAVCap.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>LAVCap: LLM-based Audio-Visual Captioning using Optimal Transport</b><br>
-                                    Kyeongha Rho<sup>*</sup>, Hyeongkeun Lee<sup>*</sup>, Valentio Iverson, Joon Son Chung<br>
-                                    ICASSP 2025<br>
-                                    <a href="https://arxiv.org/abs/2501.09291" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/KyeonghaRho/LAVCap" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/24_1_EquiAV_final.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>EquiAV: Leveraging Equivariance for Audio-Visual Contrastive Learning</b><br>
-                                    Jongsuk Kim<sup>*</sup>, Hyeongkeun Lee<sup>*</sup>, Kyeongha Rho<sup>*</sup>, Junmo Kim, Joon Son Chung<br>
-                                    ICML 2024<br>
-                                    <a href="https://arxiv.org/abs/2403.09502" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/KyeonghaRho/EquiAV" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/24-2_talknce.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>TalkNCE: Improving Active Speaker Detection with Talk-Aware Contrastive Learning</b><br>
-                                    Chaeyoung Jung<sup>*</sup>, Suyeon Lee<sup>*</sup>, Kihyun Nam, Kyeongha Rho, You Jin Kim, Youngjoon Jang, Joon Son Chung<br>
-                                    ICASSP 2024<br>
-                                    <a href="https://arxiv.org/abs/2309.12306" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/kaistmm/TalkNCE" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body border-bottom">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/23-1_that.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>That's What I Said: Fully-Controllable Talking Face Generation</b><br>
-                                    Youngjoon Jang<sup>*</sup>, Kyeongha Rho<sup>*</sup>, Jongbin Woo, Hyeongkeun Lee, Jihwan Park, Youshin Lim, Byeong-Yeol Kim, Joon Son Chung<br>
-                                    ACMMM 2023<br>
-                                    <a href="https://arxiv.org/abs/2304.03275" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://mm.kaist.ac.kr/projects/FC-TFG/" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Project Page</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/22-1_GuideFormer.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>Guideformer: Transformers for image guided depth completion</b><br>
-                                    Kyeongha Rho<sup>*</sup>, Jinsung Ha<sup>*</sup>, Youngjung Kim<br>
-                                    CVPR 2022<br>
-                                    <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Rho_GuideFormer_Transformers_for_Image_Guided_Depth_Completion_CVPR_2022_paper.html?ref=https://githubhelp.com" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="card-body">
-                            <div class="row">
-                                <div class="col-md-3 mb-2">
-                                    <div class="pub-thumbnail-image">
-                                        <img src="./assets/thumbs/22-2_ADAT.png" alt="Thumbnail">
-                                    </div>
-                                </div>
-                                <div class="col-md-9">
-                                    <b>Action-driven contrastive representation for reinforcement learning</b><br>
-                                    Minbeom Kim, Kyeongha Rho, Yong-duk Kim, Kyomin Jung<br>
-                                    Plos one (IF=3.7) 2022<br>
-                                    <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265456" class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
+        <article class="publication" id="lavcap">
+          <button type="button" class="thumbnail" aria-label="Enlarge LAVCap figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/25-1_LAVCap.png" alt="LAVCap figure" loading="lazy">
+            <span class="badge">ICASSP 2025</span>
+          </button>
+          <div>
+            <h3>LAVCap: LLM-based Audio-Visual Captioning using Optimal Transport</h3>
+            <p class="authors">
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                Hyeongkeun Lee<sup>*</sup>,
+                <a class="author" href="https://valentioiverson.github.io/" target="_blank" rel="noopener noreferrer">Valentio Iverson</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">IEEE International Conference on Acoustics, Speech and Signal Processing <strong>(ICASSP)</strong>, 2025.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2501.09291" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/KyeonghaRho/LAVCap" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Code</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Honors and Awards Section ======= -->
-    <section class="resume" id="honors">
-        <div class="container" data-aos="fade-up">
-            <div class="row">
-                <div class="col-lg-12">
-                    <hr>
-                    <h2>Honors and Awards</h2>
-
-                    <div class="resume-item">
-                        <h4>Presidential Science Scholarship</h4>
-                        <h5>2025</h5>
-                    </div>
-
-                    <div class="resume-item">
-                        <h4>Outstanding Teaching Assistant Award</h4>
-                        <h5>2024</h5>
-                    </div>
-
-                    <div class="resume-item">
-                        <h4>Kwon Young-Se Scholarship</h4>
-                        <h5>2022</h5>
-                    </div>
-
-                    <div class="resume-item">
-                        <h4>4th Place, <a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Arad_NTIRE_2020_Challenge_on_Spectral_Reconstruction_From_an_RGB_Image_CVPRW_2020_paper.pdf" target="_blank">NTIRE 2020 Challenge on Spectral Reconstruction from an RGB Image (CVPR 2020 Workshop)</a></h4>
-                        <h4>4th Place, <a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Abdelhamed_NTIRE_2020_Challenge_on_Real_Image_Denoising_Dataset_Methods_and_CVPRW_2020_paper.pdf" target="_blank">NTIRE 2020 Challenge on Real Image Denoising (CVPR 2020 Workshop)</a></h4>
-                        <h5>2020</h5>
-                    </div>
-                </div>
+        <article class="publication" id="equiav">
+          <button type="button" class="thumbnail" aria-label="Enlarge EquiAV figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/24_1_EquiAV_final.png" alt="EquiAV figure" loading="lazy">
+            <span class="badge">ICML 2024</span>
+          </button>
+          <div>
+            <h3>EquiAV: Leveraging Equivariance for Audio-Visual Contrastive Learning</h3>
+            <p class="authors">
+                <a class="author" href="https://sites.google.com/view/jongsukkim/" target="_blank" rel="noopener noreferrer">Jongsuk Kim</a><sup>*</sup>,
+                Hyeongkeun Lee<sup>*</sup>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                <a class="author" href="https://ee.kaist.ac.kr/en/professor/12315/" target="_blank" rel="noopener noreferrer">Junmo Kim</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">International Conference on Machine Learning <strong>(ICML)</strong>, 2024.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2403.09502" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/KyeonghaRho/EquiAV" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Code</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-    <!-- ======= Contact Section ======= -->
-    <section class="resume" id="contact">
-        <div class="container" data-aos="fade-up">
-            <div class="row">
-                <div class="col-lg-12">
-                    <hr>
-                    <h2>Contact</h2>
-                    <div class="text-left" style="font-size: 14px; margin-bottom:2pt">
-                        <i class="bi bi-envelope"></i> &ensp; khrho325 (at) kaist.ac.kr
-                    </div>
-                    <div class="text-left" style="font-size: 14px; margin-bottom:2pt">
-                        <i class="bi bi-geo-alt"></i> &ensp; Room 3103, N24 (LG Innovation Hall)
-                    </div>
-                    <!-- <div class="text-left" style="font-size: 14px; margin-bottom:2pt">
-                        <i class="bi bi-telephone"></i> &ensp; optional, otherwise comment out
-                    </div> -->
-                </div>
+        <article class="publication" id="talknce">
+          <button type="button" class="thumbnail" aria-label="Enlarge TalkNCE figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/24-2_talknce.png" alt="TalkNCE figure" loading="lazy">
+            <span class="badge">ICASSP 2024</span>
+          </button>
+          <div>
+            <h3>TalkNCE: Improving Active Speaker Detection with Talk-Aware Contrastive Learning</h3>
+            <p class="authors">
+                <a class="author" href="https://cyongong.github.io/" target="_blank" rel="noopener noreferrer">Chaeyoung Jung</a><sup>*</sup>,
+                <a class="author" href="https://leesyy.github.io/" target="_blank" rel="noopener noreferrer">Suyeon Lee</a><sup>*</sup>,
+                <a class="author" href="https://devkihyun.github.io/" target="_blank" rel="noopener noreferrer">Kihyun Nam</a>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong>,
+                You Jin Kim,
+                <a class="author" href="https://art-jang.github.io" target="_blank" rel="noopener noreferrer">Youngjoon Jang</a>,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">IEEE International Conference on Acoustics, Speech and Signal Processing <strong>(ICASSP)</strong>, 2024.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2309.12306" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/kaistmm/TalkNCE" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Code</a>
             </div>
-        </div>
-    </section>
-    
-    <!-- ======= Footer Section ======= -->
-    <section id="bottom">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12" style=";">
-                    <hr>
-                    <img alt="KAIST logo" class="img-responsive" src="https://mm.kaist.ac.kr/web_images/kaist_logo_trans.png" style="width:100%; max-width:100pt; margin-bottom:5pt"><br>
-                    <br>
-                </div>
+          </div>
+        </article>
+
+        <article class="publication" id="fc-tfg">
+          <button type="button" class="thumbnail" aria-label="Enlarge That’s What I Said figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/23-1_that.png" alt="That’s What I Said figure" loading="lazy">
+            <span class="badge">ACM MM 2023</span>
+          </button>
+          <div>
+            <h3>That's What I Said: Fully-Controllable Talking Face Generation</h3>
+            <p class="authors">
+                <a class="author" href="https://art-jang.github.io" target="_blank" rel="noopener noreferrer">Youngjoon Jang</a><sup>*</sup>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                Jongbin Woo,
+                Hyeongkeun Lee,
+                Jihwan Park,
+                Youshin Lim,
+                Byeong-Yeol Kim,
+                <a class="author" href="https://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a>
+            </p>
+            <p class="venue">ACM International Conference on Multimedia <strong>(ACM MM)</strong>, 2023.</p>
+            <div class="resources">
+                <a href="https://arxiv.org/abs/2304.03275" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://mm.kaist.ac.kr/projects/FC-TFG/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Project Page</a>
             </div>
-        </div>
-    </section>
+          </div>
+        </article>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    // 1) Authors 링크 자동화
-    const authors = {
-        "Kyeongha Rho": "https://kyeongharho.github.io/",
-        "Jongmin Choi": "https://cjmin.me/",
-        "Kangwook Jang": "https://sites.google.com/view/daniel-woodside-jang/home",
-        "Joon Son Chung": "https://mm.kaist.ac.kr/joon/",
-        "Youngjoon Jang": "https://art-jang.github.io",
-        "Chaeyoung Jung": "https://cyongong.github.io/",
-        "Kihyun Nam": "https://devkihyun.github.io/about/",
-        "Youngjung Kim": "https://read12300.github.io/",
-        "Minbeom Kim": "https://minbeomkim.github.io/",
-        "Jongsuk Kim": "https://sites.google.com/view/jongsukkim/",
-        "Jinsung Ha": "https://www.jinsungha.com/",
-        "Chaeyong Jung": "https://cyongong.github.io/",
-        "Jae Won Cho": "https://chojw.github.io/",
-        "Jaemin Jung": "https://jung-jaemin.github.io/",
-        "Inkyu Shin": "https://dlsrbgg33.github.io/",
-        "Valentio Iverson": "https://valentioiverson.github.io/",
-        "Suyeon Lee": "https://leesyy.github.io/",
+        <article class="publication" id="guideformer">
+          <button type="button" class="thumbnail" aria-label="Enlarge GuideFormer figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/22-1_GuideFormer.png" alt="GuideFormer figure" loading="lazy">
+            <span class="badge">CVPR 2022</span>
+          </button>
+          <div>
+            <h3>GuideFormer: Transformers for Image Guided Depth Completion</h3>
+            <p class="authors">
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong><sup>*</sup>,
+                <a class="author" href="https://www.jinsungha.com/" target="_blank" rel="noopener noreferrer">Jinsung Ha</a><sup>*</sup>,
+                <a class="author" href="https://read12300.github.io/" target="_blank" rel="noopener noreferrer">Youngjung Kim</a>
+            </p>
+            <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2022.</p>
+            <div class="resources">
+                <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Rho_GuideFormer_Transformers_for_Image_Guided_Depth_Completion_CVPR_2022_paper.html" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            </div>
+          </div>
+        </article>
 
-        // "Jihoon Kim": "https://sites.google.com/view/jhoonkim/",
-        // "Hyeonggon Ryu": "https://sites.google.com/view/hyeonggonryu",
-        // "Arda Senocak": "https://ardasnck.github.io/",
-        
-    };
+        <article class="publication" id="adat">
+          <button type="button" class="thumbnail" aria-label="Enlarge Action-driven contrastive representation figure" aria-controls="preview" aria-expanded="false">
+            <img src="assets/thumbs/22-2_ADAT.png" alt="Action-driven contrastive representation figure" loading="lazy">
+            <span class="badge">PLOS ONE 2022</span>
+          </button>
+          <div>
+            <h3>Action-driven contrastive representation for reinforcement learning</h3>
+            <p class="authors">
+                <a class="author" href="https://minbeomkim.github.io/" target="_blank" rel="noopener noreferrer">Minbeom Kim</a>,
+                <strong><a class="author" href="https://kyeongharho.github.io/" target="_blank" rel="noopener noreferrer">Kyeongha Rho</a></strong>,
+                Yong-duk Kim,
+                <a class="author" href="https://ece.snu.ac.kr/research-faculty/faculty/full-time?md=view&amp;profid=p805" target="_blank" rel="noopener noreferrer">Kyomin Jung</a>
+            </p>
+            <p class="venue">PLOS ONE, 2022.</p>
+            <div class="resources">
+                <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265456" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            </div>
+          </div>
+        </article>
+      </section>
 
-    const pubDivs = document.querySelectorAll("#pubs .card-body");
+      <section id="honors">
+        <h2>Honors and Awards</h2>
+        <ul class="records">
+          <li><time datetime="2026">2026</time><span><strong>Top Reviewer</strong>, NeurIPS 2026</span></li>
+          <li><time datetime="2025">2025</time><span><strong>Presidential Science Scholarship</strong> (one of 120 graduate students selected nationwide)</span></li>
+          <li><time datetime="2024">2024</time><span><strong>Outstanding Teaching Assistant Award</strong>, KAIST</span></li>
+          <li><time datetime="2022">2022</time><span><strong>Kwon Young-Se Scholarship</strong> (ranked first in KAIST EE graduate admissions)</span></li>
+          <li><time datetime="2020">2020</time><span><strong>4th Place, <a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Arad_NTIRE_2020_Challenge_on_Spectral_Reconstruction_From_an_RGB_Image_CVPRW_2020_paper.pdf" target="_blank" rel="noopener noreferrer">NTIRE Challenge on Spectral Reconstruction from an RGB Image</a></strong> (CVPR 2020 Workshop)</span></li>
+          <li><time datetime="2020">2020</time><span><strong>4th Place, <a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Abdelhamed_NTIRE_2020_Challenge_on_Real_Image_Denoising_Dataset_Methods_and_CVPRW_2020_paper.pdf" target="_blank" rel="noopener noreferrer">NTIRE Challenge on Real Image Denoising</a></strong> (CVPR 2020 Workshop)</span></li>
+        </ul>
+      </section>
 
-    pubDivs.forEach(div => {
-        for (const [name, link] of Object.entries(authors)) {
-            const safeName = name.replace(/\./g, "\\.");
-            const regex = new RegExp(`\\b${safeName}\\b`, "g");
+      <section id="service">
+        <h2>Academic Service</h2>
+        <ul class="service">
+          <li>Conference Reviewer: <span>ICASSP 2027</span>, <span>AAAI 2027</span>, <span>NeurIPS 2026</span>, <span>ACM MM 2026</span>, <span>CVPR 2026</span>, <span>ICASSP 2026</span>, <span>NeurIPS 2025</span>, <span>ICCV 2025</span>, <span>CVPR 2025</span></li>
+        </ul>
+      </section>
 
-            let displayHTML;
-            if (name === "Kyeongha Rho") {
-                displayHTML = `<a class="author" href="${link}" target="_blank" style="text-decoration: underline;"><strong>${name}</strong></a>`;
-            } else {
-                displayHTML = `<a class="author" href="${link}" target="_blank" style="text-decoration: underline;">${name}</a>`;
-            }
+      <section id="teaching">
+        <h2>Teaching</h2>
+        <ul class="records">
+          <li><span>Spring 2024</span><span>Teaching Assistant, <strong>Speech Recognition Systems</strong> (EE738), KAIST</span></li>
+          <li><span>Fall 2023</span><span>Head Teaching Assistant, <strong>Deep Learning for Computer Vision</strong> (EE488), KAIST</span></li>
+          <li><span>Spring 2023</span><span>Teaching Assistant, <strong>Speech Recognition Systems</strong> (EE738), KAIST</span></li>
+          <li><span>Fall 2022</span><span>Teaching Assistant, <strong>Deep Learning for Computer Vision</strong> (EE488), KAIST</span></li>
+        </ul>
+      </section>
 
-            div.innerHTML = div.innerHTML.replace(regex, displayHTML);
-        }
-    });
+      <footer>
+        <span>Room 3103, N24 (LG Innovation Hall), KAIST</span>
+        <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+      </footer>
+    </main>
+  </div>
 
-    const preview = document.createElement("img");
-    preview.className = "publication-preview";
-    preview.alt = "";
-    preview.hidden = true;
-    document.body.append(preview);
+  <img id="preview" alt="" hidden>
+  <dialog id="viewer" aria-labelledby="figure-name">
+    <form method="dialog">
+      <strong id="figure-name"></strong>
+      <button aria-label="Close figure"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </form>
+    <div class="pan">
+      <button type="button" aria-label="Zoom figure" aria-pressed="false"><img alt=""></button>
+    </div>
+  </dialog>
 
-    function showPreview(image) {
-        preview.src = image.currentSrc || image.src;
-        preview.style.setProperty("--preview-left", (image.getBoundingClientRect().right + 12) + "px");
-        preview.hidden = false;
-    }
-
-    function hidePreview() {
-        preview.hidden = true;
-    }
-
-    document.querySelectorAll("#pubs .pub-thumbnail-image img").forEach(image => {
-        image.tabIndex = 0;
-        image.addEventListener("pointerenter", event => {
-            if (event.pointerType === "mouse") showPreview(image);
-        });
-        image.addEventListener("pointerleave", hidePreview);
-        image.addEventListener("focus", () => {
-            if (image.matches(":focus-visible")) showPreview(image);
-        });
-        image.addEventListener("blur", hidePreview);
-    });
-
-    document.addEventListener("keydown", event => {
-        if (event.key === "Escape") hidePreview();
-    });
-
-    // 2) 시스템 다크모드 설정에 따라 자동 적용
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (prefersDark) {
-        document.body.classList.add('dark-mode');
-    }
-
-    // 3) 다크모드 토글 버튼 이벤트 연결
-    const toggleBtn = document.getElementById('darkModeToggle');
-    if (toggleBtn) {
-        toggleBtn.textContent = document.body.classList.contains('dark-mode') ? 'Light Mode' : 'Dark Mode';
-        toggleBtn.addEventListener('click', function() {
-            document.body.classList.toggle('dark-mode');
-            this.textContent = document.body.classList.contains('dark-mode') ? 'Light Mode' : 'Dark Mode';
-        });
-    }
-});
-</script>
-
-
+  <!-- Bootstrap Icons (MIT, assets/bootstrap-icons-LICENSE.txt) and Google Scholar from Simple Icons (CC0). -->
+  <svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="scholar" viewBox="0 0 24 24">
+      <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 16 16">
+      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 16 16">
+      <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 16 16">
+      <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
+    </symbol>
+    <symbol id="paper" viewBox="0 0 16 16">
+      <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+      <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 16 16">
+      <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855q-.215.403-.395.872c.705.157 1.472.257 2.282.287zM4.249 3.539q.214-.577.481-1.078a7 7 0 0 1 .597-.933A7 7 0 0 0 3.051 3.05q.544.277 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9 9 0 0 1-1.565-.667A6.96 6.96 0 0 0 1.018 7.5zm1.4-2.741a12.3 12.3 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332M8.5 5.09V7.5h2.99a12.3 12.3 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.6 13.6 0 0 1 7.5 10.91V8.5zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741zm-3.282 3.696q.18.469.395.872c.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a7 7 0 0 1-.598-.933 9 9 0 0 1-.481-1.079 8.4 8.4 0 0 0-1.198.49 7 7 0 0 0 2.276 1.522zm-1.383-2.964A13.4 13.4 0 0 1 3.508 8.5h-2.49a6.96 6.96 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667m6.728 2.964a7 7 0 0 0 2.275-1.521 8.4 8.4 0 0 0-1.197-.49 9 9 0 0 1-.481 1.078 7 7 0 0 1-.597.933M8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855q.216-.403.395-.872A12.6 12.6 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.96 6.96 0 0 0 14.982 8.5h-2.49a13.4 13.4 0 0 1-.437 3.008M14.982 7.5a6.96 6.96 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008zM11.27 2.461q.266.502.482 1.078a8.4 8.4 0 0 0 1.196-.49 7 7 0 0 0-2.275-1.52c.218.283.418.597.597.932m-.488 1.343a8 8 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5"/>
+    </symbol>
+    <symbol id="menu" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 16 16">
+      <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 16 16">
+      <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 16 16">
+      <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+      <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/>
+    </symbol>
+  </svg>
 </body>
 </html>
-
