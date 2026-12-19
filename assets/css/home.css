@@ -142,11 +142,16 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
   overflow: auto;
 }
 .portrait {
-  display: block;
   width: 180px;
-  height: auto;
+  overflow: hidden;
   border-radius: 50%;
   margin: 0 auto 20px;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: scale(1.45);
 }
 h1, h2 { font: 650 27px/1.24 var(--serif); letter-spacing: -.025em; color: var(--ink); }
 h1 { font-size: 29px; font-weight: 700; }
